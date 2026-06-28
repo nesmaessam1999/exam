@@ -1,0 +1,154 @@
+
+
+@media (max-width: 992px) {
+    
+    .container {
+        padding-left: 20px ;
+        padding-right: 20px ;
+        width: 100% ;
+        max-width: 100% ;
+    }
+    .navbar .nav-link.active::after {
+        display: none ;
+    }
+    .dropdown-menu-custom {
+        width: 100% ;
+        min-width: 100% ;
+        max-width: 100% ;
+        padding: 1.5rem ;
+        border-radius: 16px ;
+        margin-top: 8px ;
+        position: relative ;
+        left: 0 ;
+        right: 0 ;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.08) ;
+        border: 1px solid rgba(0,0,0,0.04) ;
+    }
+    
+    .dropdown-menu-custom .container {
+        padding: 0 ;
+        max-width: 100% ;
+    }
+    
+    .dropdown-menu-custom .row {
+        flex-direction: column;
+        gap: 1.5rem;
+        margin: 0 ;
+        padding: 0 ;
+        width: 100% ;
+    }
+    
+    .dropdown-menu-custom .col-12.col-md-6.col-lg-4 {
+        width: 100% ;
+        flex: 0 0 100% ;
+        max-width: 100% ;
+        padding: 0 ;
+    }
+    
+    .dropdown-menu-custom h6 {
+        font-size: 1rem;
+        margin-bottom: 0.75rem ;
+        color: var(--main-color);
+    }
+    
+    .menu-item {
+        padding: 8px 12px ;
+        gap: 0.75rem ;
+        width: 100% ;
+        border-radius: 10px ;
+        transition: background 0.2s ease;
+        display: flex ;
+        align-items: center ;
+    }
+    
+    .menu-item:hover {
+        background: #FCF5F2 ;
+    }
+    
+    .menu-icon {
+        width: 36px ;
+        height: 36px ;
+        font-size: 13px ;
+        border-radius: 8px ;
+        flex-shrink: 0 ;
+        display: flex ;
+        align-items: center ;
+        justify-content: center ;
+    }
+    
+    .menu-item > div {
+        flex: 1;
+        min-width: 0;
+    }
+    
+    .menu-item span {
+        font-size: 14px;
+        display: block;
+    }
+    
+    .menu-item small {
+        font-size: 12px;
+        display: block;
+    }
+    
+    .menu_last {
+        padding: 1rem ;
+        border-radius: 14px ;
+        margin-top: 0.25rem;
+        width: 100% ;
+    }
+    
+    .menu_last .d-flex.flex-column {
+        gap: 0.4rem ;
+    }
+    
+    .menu_last span {
+        font-size: 14px ;
+    }
+    
+    .menu_last small {
+        font-size: 12px ;
+    }
+    
+    .menu_last a {
+        font-size: 14px ;
+        display: inline-block;
+    }
+    nav .btn{
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+    }
+    .btn-top{
+         border: 1px solid #ddd;   
+        padding: 12px;
+    }
+      .btn-top,
+    .btn{
+        display: block;
+        width: 100%;
+    }
+    .rapper,
+    .rap,
+    .main p,
+    .Testimonials .parent_inner{
+        width:100%;
+    }
+    
+    .FAQ .rap{
+        width:100%;
+    }
+        .budget_card{
+        width:100%;
+    }
+
+    .contact_left{
+    border-radius:0 0 30px 30px ;
+}
+
+.contact_right{
+    border-radius: 0 0 30px 30px ;
+}
+   
+  
+}
